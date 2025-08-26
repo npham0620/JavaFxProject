@@ -1,0 +1,22 @@
+#bigButton {
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-border-color: rgb(223, 163, 0);
+    -fx-border-width: 2px;
+    -fx-font-weight: bold;
+}
+
+#reassignButton {
+    -fx-background-color: rgb(190, 190, 190);
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-border-color: rgb(255, 255, 255);
+    -fx-border-width: 2px;
+    -fx-font-weight: bold;
+    -fx-font-size: 20px;
+}
+
+#reassignButton:hover {
+    -fx-background-color: rgb(196, 47, 47);
+    -fx-text-fill: rgb(255,255,255);
+}
