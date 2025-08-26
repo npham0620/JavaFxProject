@@ -1,3 +1,5 @@
+Aggies do not lie, cheat, or steal.
+
 Please understand that due to pathing complications, my project folder does not follow the same format as the in class documentation.
 The lib folder was originally empty because I used the Java Project Manager extension to upload the .jar files into Referenced Libraries. This can be seen in settings.json.
 The bin folder that is not inside lib is needed to be able to run the UI using the code runner extension.
